@@ -1,0 +1,16 @@
+{
+  "name": "cordova-plugin-adv-vibrate",
+  "version": "1.0.0",
+  "description": "Advanced vibration plugin for Cordova (Android only)",
+  "cordova": {
+    "id": "cordova-plugin-adv-vibrate",
+    "platforms": ["android"]
+  },
+  "keywords": [
+    "cordova",
+    "vibration",
+    "android"
+  ],
+  "author": "TonNom",
+  "license": "MIT"
+}

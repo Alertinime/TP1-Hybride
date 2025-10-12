@@ -14,6 +14,7 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "cordova-android": "^14.0.1",
+    "cordova-plugin-adv-vibrate": "file:plugin",
     "cordova-plugin-file": "^8.1.3",
     "cordova-plugin-whitelist": "1"
   },
@@ -25,8 +26,8 @@
       "cordova-plugin-file": {
         "ANDROIDX_WEBKIT_VERSION": "1.4.0"
       },
-      "cordova-plugin-whitelist": {}
+      "cordova-plugin-whitelist": {},
+      "cordova-plugin-adv-vibrate": {}
     }
-  },
-  "dependencies": {}
+  }
 }

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-adv-vibrate" version="1.0.0"
+        xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>AdvancedVibrate</name>
+  <description>Advanced vibration patterns for Cordova (Android only)</description>
+
+  <js-module src="www/advVibrate.js" name="advVibrate">
+    <clobbers target="advVibrate"/>
+    <clobbers target="window.advVibrate"/>
+  </js-module>
+
+  <platform name="android">
+    <config-file target="AndroidManifest.xml" parent="/manifest">
+      <uses-permission android:name="android.permission.VIBRATE" />
+    </config-file>
+
+    <config-file target="res/xml/config.xml" parent="/*">
+      <feature name="AdvVibrate">
+        <param name="android-package" value="com.example.AdvVibrate"/>
+      </feature>
+    </config-file>
+
+    <!-- adapte ici : -->
+    <source-file src="android/AdvVibrate.java" target-dir="src/com/example"/>
+  </platform>
+</plugin>
